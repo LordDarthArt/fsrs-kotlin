@@ -1,0 +1,11 @@
+[versions]
+kotlin = "2.1.21"
+agp = "8.7.3"
+androidCompileSdk = "35"
+androidMinSdk = "24"
+vanniktechPublish = "0.30.0"
+
+[plugins]
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+androidLibrary = { id = "com.android.library", version.ref = "agp" }
+mavenPublish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktechPublish" }
